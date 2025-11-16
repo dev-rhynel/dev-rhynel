@@ -1,17 +1,25 @@
+
 <h1 align="center">Hi There, I'm Rhynel 👋</h1>
 
-###
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dev-rhynel&color=brightgreen&style=for-the-badge" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dev-rhynel&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dev-rhynel&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+---
 
-###
+## 🧑‍💻 **About Me**
+
+I am a **Senior Full-stack Developer** from the Philippines 🇵🇭.
+
+- 🚀 Passionate about **React Native, Next.js, Node.js, and AWS**  
+- 🧠 Interested in **AI + automation + scalable backend systems**  
+- 🌱 Always learning new technologies & patterns  
+- 🤝 Open to collaboration on **React Native, SaaS, startup MVPs, serverless, AI tools**  
+- 💼 Building digital products since **2018**
+
+---
 
 <img align="right" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-
-###
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
@@ -121,8 +129,37 @@
 
 ###
 
-<br clear="both">
 
-<img src="https://raw.githubusercontent.com/dev-rhynel/dev-rhynel/output/snake.svg" alt="Snake animation" />
 
-###
+## 🔥 **My Stats**
+
+### ⭐ GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dev-rhynel&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-rhynel&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+### 📊 Contributions
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-rhynel&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🚀 Featured Skills
+
+- Full-stack app development (Web + Mobile)  
+- AWS serverless (Lambda, API Gateway, S3, DynamoDB)  
+- Real-time apps (WebSockets, WS Gateways)  
+- SaaS dashboards + admin panels  
+- Payment integrations (Stripe, PayPal)  
+- Performance optimization & clean architecture  
+
+---
+
+
+<img src="https://profile-readme-generator.com/assets/snake.svg" style="width: 100%" alt="Snake animation" />
